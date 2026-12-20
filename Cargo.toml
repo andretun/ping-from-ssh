@@ -1,0 +1,10 @@
+[package]
+name = "ping-from-ssh"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+ping-rs = "0.1.2"
+futures = "0.3.34"
+clap = { version = "4.0", features = ["derive"] }
+dirs = "7.0.0"
