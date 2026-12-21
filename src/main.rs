@@ -120,5 +120,8 @@ fn main() -> std::io::Result<()> {
             break;
         }
     }
-    ping(addr)
+    loop {
+        ping(addr)?;
+        std::thread::sleep(Duration::from_secs(1));
+    }
 }
